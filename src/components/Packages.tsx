@@ -4,6 +4,17 @@ import { FadeIn } from "@/components/fade-in";
 import { siteContent } from "@/content/site";
 
 export function Packages() {
+  const comparisonOptions = [
+    {
+      name: "Meal plan only",
+      price: siteContent.standaloneMealPlan.price,
+    },
+    ...siteContent.packages.map((program) => ({
+      name: program.name,
+      price: program.price,
+    })),
+  ];
+
   return (
     <section
       id="packages"
@@ -120,10 +131,146 @@ export function Packages() {
           })}
         </div>
 
+        <FadeIn>
+          <article className="relative mt-8 overflow-hidden rounded-xl border border-burgundy/15 bg-[#f8f3ed] shadow-[0_18px_45px_-38px_rgba(75,20,43,0.65)] sm:mt-10">
+            <div className="grid gap-7 p-5 sm:p-8 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-center lg:gap-12 lg:p-10">
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-burgundy sm:text-sm">
+                  {siteContent.standaloneMealPlan.eyebrow}
+                </p>
+                <div className="mt-3">
+                  <h3 className="max-w-[700px] font-display text-3xl leading-tight tracking-[-0.025em] text-burgundy-dark sm:text-4xl">
+                    {siteContent.standaloneMealPlan.title}
+                  </h3>
+                </div>
+                <p className="mt-3 text-sm leading-6 text-stone-700 sm:max-w-[850px] sm:text-base sm:leading-7">
+                  {siteContent.standaloneMealPlan.description}
+                </p>
+                <p className="mt-2 flex items-center gap-2 text-sm font-medium text-burgundy-dark">
+                  <Clock3 aria-hidden="true" size={16} />
+                  {siteContent.standaloneMealPlan.duration}
+                </p>
+
+                <ul className="mt-5 grid gap-3 sm:grid-cols-3 sm:gap-4">
+                  {siteContent.standaloneMealPlan.includes.map((item) => (
+                    <li
+                      key={item}
+                      className="flex items-start gap-2.5 text-sm leading-6 text-stone-700"
+                    >
+                      <Check
+                        aria-hidden="true"
+                        size={17}
+                        className="mt-0.5 shrink-0 text-burgundy"
+                      />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+
+                <p className="mt-5 border-l-2 border-burgundy/40 pl-3 text-sm leading-6 text-burgundy-dark/85">
+                  {siteContent.standaloneMealPlan.suitability}
+                </p>
+              </div>
+
+              <div className="flex flex-col items-start gap-3 border-t border-burgundy/15 pt-5 lg:w-[240px] lg:border-l lg:border-t-0 lg:items-stretch lg:pl-8 lg:pt-0">
+                <p className="font-display text-3xl text-burgundy-dark sm:text-4xl lg:text-center">
+                  {siteContent.standaloneMealPlan.price}
+                </p>
+                <Button
+                  className="w-full"
+                  href={siteContent.bookingUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  variant="primary"
+                  icon={<ArrowUpRight aria-hidden="true" size={16} />}
+                >
+                  Book meal plan
+                </Button>
+                <p className="text-xs leading-5 text-stone-600">
+                  {siteContent.standaloneMealPlan.addOn}
+                </p>
+              </div>
+            </div>
+          </article>
+        </FadeIn>
+
+        <FadeIn>
+          <div className="mt-14 sm:mt-16">
+            <div className="mx-auto mb-6 max-w-[700px] text-center">
+              <h3 className="font-display text-3xl tracking-[-0.025em] text-burgundy-dark sm:text-4xl">
+                {siteContent.packageComparison.title}
+              </h3>
+              <p className="mt-3 text-sm leading-6 text-stone-700 sm:text-base sm:leading-7">
+                {siteContent.packageComparison.description}
+              </p>
+            </div>
+
+            <p className="mb-2 text-xs text-stone-500 sm:hidden">
+              Swipe to compare all four options.
+            </p>
+            <div className="overflow-x-auto rounded-xl border border-burgundy/15 bg-white shadow-[0_18px_45px_-40px_rgba(75,20,43,0.7)]">
+              <table className="w-full min-w-[900px] border-separate border-spacing-0 text-left text-sm">
+                <caption className="sr-only">
+                  Comparison of the standalone personalized meal plan and the
+                  Starter, Thrive, and Nourish packages
+                </caption>
+                <thead>
+                  <tr className="bg-burgundy-dark text-white">
+                    <th
+                      scope="col"
+                      className="sticky left-0 z-5 w-[160px] sm:w-[220px] min-w-[160px] sm:min-w-[220px] border-r border-white/15 bg-burgundy px-5 py-5 text-xs font-semibold uppercase tracking-[0.12em] text-white/85"
+                    >
+                      What is included
+                    </th>
+                    {comparisonOptions.map((option, index) => (
+                      <th
+                        key={option.name}
+                        scope="col"
+                        className={`min-w-[170px] px-5 py-5 align-top ${index === 2 ? "bg-burgundy-dark" : "bg-burgundy"}`}
+                      >
+                        <span className="block font-display text-xl font-normal sm:text-2xl">
+                          {option.name}
+                        </span>
+                        <span className="mt-1 block text-sm font-medium text-white/75">
+                          {option.price}
+                        </span>
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {siteContent.packageComparison.rows.map((row, rowIndex) => (
+                    <tr
+                      key={row.label}
+                      className={
+                        rowIndex % 2 === 0 ? "bg-[#fbf8f5]" : "bg-white"
+                      }
+                    >
+                      <th
+                        scope="row"
+                        className={`sticky left-0 z-10 min-w-[160px] sm:min-w-[220px] border-r border-b border-burgundy/15 px-5 py-4 font-semibold text-burgundy-dark ${rowIndex % 2 === 0 ? "bg-[#fbf8f5]" : "bg-white"}`}
+                      >
+                        {row.label}
+                      </th>
+                      {row.values.map((value, valueIndex) => (
+                        <td
+                          key={`${row.label}-${comparisonOptions[valueIndex].name}`}
+                          className={`border-b border-burgundy/10 px-5 py-4 leading-6 text-stone-700 ${valueIndex === 2 ? "bg-burgundy/[0.035]" : ""}`}
+                        >
+                          {value}
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </FadeIn>
+
         <p className="mt-5 text-center text-xs leading-5 text-stone-500 sm:text-sm">
           {siteContent.packageSection.bookingNote}
         </p>
-
       </div>
     </section>
   );

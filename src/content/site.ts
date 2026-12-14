@@ -106,65 +106,142 @@ export const siteContent = {
   ],
   packageSection: {
     eyebrow: "Nutrition support programs",
-    title: "Find the level of support that fits your goals.",
+    title: "Choose support that fits your goals and your life.",
     description:
-      "Choose from a focused two-week start to consistent support over two months. Each program combines personalized nutrition guidance with practical next steps.",
+      "From a focused starting point to longer-term guidance, each virtual program brings together evidence-informed nutrition care and practical support.",
     bookingNote: "Booking and payment are completed through the Colib client portal.",
   },
   packages: [
     {
       name: "Starter",
-      price: "$199",
-      duration: "14 days",
-      description: "A clear place to begin when you have a specific concern.",
+      price: "$145 CAD",
+      duration: "3 weeks",
+      description:
+        "Get professional guidance and a practical way forward, while keeping the flexibility to put recommendations into practice on your own.",
       bestFor:
-        "Someone looking for professional direction without committing to a longer program.",
+        "People with a specific nutrition concern or who are ready to get started without ongoing follow-up consultations or a meal plan.",
       includes: [
-        "60-minute comprehensive nutrition assessment",
-        "Personalized nutrition recommendations",
-        "Goal-setting session",
-        "Practical action plan",
-        "Nutrition resources",
-        "14 days of secure messaging support",
+        "One 60-minute comprehensive nutrition assessment",
+        "Review of health history, eating habits, and nutrition concerns",
+        "Personalized recommendations and collaborative goal setting",
+        "Practical action steps tailored to your health goals",
+        "Nutrition education resources and handouts",
+        "Personalized tracking tools where appropriate",
+        "Evidence-supported supplement information, if needed",
+        "Three weeks of secure messaging support",
+        "Personalized 7-day meal plan for $155 CAD (38% off the standalone price)",
       ],
     },
     {
       name: "Thrive",
-      price: "$399",
-      duration: "1 month",
-      description: "Support to turn nutrition advice into everyday habits.",
-      bestFor: "Many chronic health conditions and weight management goals.",
+      price: "$380 CAD",
+      duration: "2 months",
+      description:
+        "A personalized meal plan, food skills, and accountability to help turn nutrition guidance into habits that work in real life.",
+      bestFor:
+        "People who want a meal plan alongside practical education and support for many chronic conditions or weight-management goals.",
       featured: true,
       includes: [
-        "60-minute comprehensive assessment",
-        "2 × 45-minute follow-up sessions",
-        "Personalized nutrition plan",
-        "Goal setting and progress review",
-        "1 month of secure messaging support",
-        "Nutrition education tailored to your goals",
-        "Practical meal ideas",
-        "Accountability and troubleshooting",
+        "One 60-minute comprehensive nutrition assessment",
+        "Review of health history, eating habits, and nutrition concerns",
+        "Personalized nutrition recommendations and collaborative goal setting",
+        "Personalized 7-day meal plan and grocery list",
+        "One 45-minute follow-up consultation",
+        "One 45-minute meal-planning and food-skills session",
+        "Evidence-supported supplement information, if needed",
+        "Nutrition education resources and tracking tools where appropriate",
+        "Two months of secure messaging support",
+        "Progress review and adjustments to recommendations",
       ],
     },
     {
       name: "Nourish",
-      price: "$599",
-      duration: "2 months",
-      description: "Consistent support and accountability over time.",
+      price: "$580 CAD",
+      duration: "4 months",
+      description:
+        "Build a stronger foundation for lasting nutrition habits with extended guidance, accountability, and a plan for maintaining progress.",
       bestFor:
-        "Clients who know they would benefit from ongoing support rather than a one-time appointment.",
+        "People with several health or nutrition goals, or who would benefit from more time and support to build sustainable habits.",
       includes: [
-        "60-minute comprehensive assessment",
-        "3 × 45-minute follow-up sessions",
-        "Personalized nutrition strategy",
-        "2 months of secure messaging support",
-        "Personalized meal ideas and menu guidance",
-        "Nutrition education sessions",
-        "Goal tracking and accountability check-ins",
-        "Adjustments based on progress",
+        "One 60-minute comprehensive nutrition assessment",
+        "Review of health history, eating habits, and nutrition concerns",
+        "Personalized nutrition recommendations and collaborative goal setting",
+        "Personalized 7-day meal plan and grocery list",
+        "Two 45-minute follow-up consultations",
+        "One 45-minute meal-planning and food-skills session",
+        "Evidence-supported supplement information, if needed",
+        "Nutrition education resources and tracking tools where appropriate",
+        "Four months of secure messaging support",
+        "Ongoing progress reviews and adjustments",
+        "Long-term maintenance and sustainability strategies",
       ],
     },
   ],
+  standaloneMealPlan: {
+    eyebrow: "A focused, standalone service",
+    title: "Just looking for a personalized meal plan?",
+    description:
+      "If you have a clear nutrition goal and do not need ongoing nutrition counselling, get a practical 7-day plan shaped around your preferences, lifestyle, and nutrition needs.",
+    price: "$250 CAD",
+    duration: "30-minute virtual consultation",
+    includes: [
+      "A brief consultation with a Registered Dietitian",
+      "Personalized 7-day meal plan and adaptable grocery list",
+      "One week of secure messaging support after receiving your plan",
+    ],
+    addOn:
+      "Already on a Starter package? Add the personalized 7-day meal plan, grocery list, and one extra week of secure messaging for $155 CAD — 38% off the standalone price.",
+    suitability:
+      "This standalone service may not be the right fit for complex health conditions, multiple nutrition concerns, or goals that need ongoing guidance. Starter, Thrive, or Nourish may be a better fit.",
+  },
+  packageComparison: {
+    title: "Compare your options",
+    description:
+      "See what is included in each option. The meal plan is available on its own, as a Starter add-on, or as part of Thrive and Nourish.",
+    rows: [
+      {
+        label: "Support period",
+        values: ["1 week", "3 weeks", "2 months", "4 months"],
+      },
+      {
+        label: "Initial virtual consultation",
+        values: ["30 minutes", "60 minutes", "60 minutes", "60 minutes"],
+      },
+      {
+        label: "Personalized 7-day meal plan",
+        values: ["Included", "Optional add-on: 38% off ($155 CAD)", "Included", "Included"],
+      },
+      {
+        label: "Grocery list",
+        values: ["Included", "With meal-plan add-on", "Included", "Included"],
+      },
+      {
+        label: "Meal-planning and food-skills session",
+        values: ["Not included", "Not included", "1 session (45 minutes)", "1 session (45 minutes)"],
+      },
+      {
+        label: "Follow-up consultations",
+        values: ["Not included", "Not included", "1 session (45 minutes)", "2 sessions (45 minutes)"],
+      },
+      {
+        label: "Secure messaging",
+        values: [
+          "1 week after receiving your plan",
+          "3 weeks; add-on includes 1 extra week",
+          "2 months",
+          "4 months",
+        ],
+      },
+      {
+        label: "Progress reviews and adjustments",
+        values: ["Not included", "Not included", "Included", "Ongoing"],
+      },
+      {
+        label: "Long-term maintenance strategies",
+        values: ["Not included", "Not included", "Not included", "Included"],
+      },
+    ],
+  },
   oneOffSection: {
     eyebrow: "One-time nutrition support",
     title: "Looking for one-time nutrition support?",
@@ -210,7 +287,7 @@ export const siteContent = {
     {
       name: "Initial nutrition consultation",
       duration: "60 minutes",
-      price: "$170",
+      price: "$170 CAD",
       description:
         "A comprehensive conversation about your nutrition needs, with personalized strategies and goals to guide your next steps.",
       note: "A standalone appointment; no follow-up sessions are included.",
@@ -218,24 +295,25 @@ export const siteContent = {
     {
       name: "Follow-up consultation",
       duration: "45 minutes",
-      price: "$110",
+      price: "$110 CAD",
       description:
         "A focused follow-up for people who have already completed an initial consultation with Grace.",
       note: "For returning clients after an initial session.",
     },
     {
       name: "Personalized 7-day meal plan",
-      duration: "Documentation",
-      price: "$120",
+      duration: "30-minute virtual consultation",
+      price: "$250 CAD",
       description:
-        "A personalized meal-plan option for people who want a plan without booking a consultation.",
-      note: "Complete the required details through the Colib booking flow.",
+        "A personalized plan shaped around your food preferences, lifestyle, goals, and nutrition needs, with an adaptable grocery list.",
+      note:
+        "Includes one week of secure messaging after you receive your plan. This is a standalone service, not ongoing nutrition counselling.",
     },
   ],
   quickCheckIn: {
     name: "Quick check-in",
     duration: "45 minutes",
-    price: "$95",
+    price: "$95 CAD",
     eligibility: "Available to previous clients only",
     description:
       "A lower-cost, 45-minute option for returning clients whose package has ended and who need brief follow-up support. This is not an initial appointment; it is reserved for people who have worked with Grace before.",
@@ -260,7 +338,7 @@ export const siteContent = {
     {
       question: "What is the difference between Thrive and Nourish?",
       answer:
-        "Thrive is a one-month program with an assessment, two follow-up sessions, and one month of secure messaging. Nourish provides a longer two-month support period, three follow-up sessions, two months of messaging, goal tracking, and adjustments as you progress.",
+        "Both include a personalized 7-day meal plan and grocery list, a meal-planning and food-skills session, and secure messaging. Thrive provides two months of support and one follow-up consultation; Nourish extends support to four months, includes two follow-up consultations, and adds ongoing progress reviews and long-term maintenance strategies.",
     },
     {
       question: "Can I book a single appointment?",
@@ -275,7 +353,7 @@ export const siteContent = {
     {
       question: "Are appointments virtual or in person?",
       answer:
-        "Appointments may be available virtually or in person, as needed. The Colib booking page shows the format available for the appointment you choose.",
+        "All appointments are virtual. The Colib booking page provides the details for the appointment or package you choose.",
     },
     {
       question: "How do I book?",
