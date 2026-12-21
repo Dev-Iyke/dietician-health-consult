@@ -7,13 +7,16 @@ import { FadeIn } from "@/components/fade-in";
 import { siteContent } from "@/content/site";
 
 type EmbedState = "loading" | "ready" | "error";
+const MIN_READY_EMBED_HEIGHT = 1000;
 
 export function CalendlyDiscoveryCall() {
   const [embedState, setEmbedState] = useState<EmbedState>("loading");
+  const [embedHeight, setEmbedHeight] = useState(280);
 
   useEffect(() => {
     const timeout = window.setTimeout(() => {
-      setEmbedState((current) => (current === "loading" ? "error" : current));
+      setEmbedHeight(240);
+      setEmbedState("error");
     }, 30000);
 
     function handleCalendlyMessage(event: MessageEvent) {
@@ -21,6 +24,17 @@ export function CalendlyDiscoveryCall() {
       if (typeof event.data?.event !== "string") return;
       if (!event.data.event.startsWith("calendly.")) return;
 
+      let reportedHeight = MIN_READY_EMBED_HEIGHT;
+      if (event.data.event === "calendly.page_height") {
+        const height = event.data.payload?.height;
+        if (typeof height === "string" && /^\d+(?:\.\d+)?px$/.test(height)) {
+          reportedHeight = Number.parseFloat(height);
+        }
+      }
+
+      setEmbedHeight((current) =>
+        Math.max(current, MIN_READY_EMBED_HEIGHT, reportedHeight),
+      );
       setEmbedState("ready");
       window.clearTimeout(timeout);
     }
@@ -59,13 +73,13 @@ export function CalendlyDiscoveryCall() {
         <FadeIn>
           <div className="mx-auto mt-8 max-w-[1080px] sm:mt-10">
             <div
-              className="relative min-h-[700px] bg-cream"
+              className="relative bg-cream"
               aria-busy={embedState === "loading"}
             >
               <div
-                className="calendly-inline-widget h-[700px] min-w-[320px] w-full"
+                className="calendly-inline-widget min-w-[320px] w-full"
                 data-url={siteContent.calendlyUrl}
-                data-resize="true"
+                style={{ height: `${embedHeight}px` }}
               />
 
               {embedState === "loading" ? (
@@ -87,7 +101,7 @@ export function CalendlyDiscoveryCall() {
               {embedState === "error" ? (
                 <div
                   role="alert"
-                  className="border absolute inset-0 z-10 flex flex-col items-center justify-start bg-[#fcf6f4] px-6 pt-10 text-center sm:pt-14"
+                  className="absolute inset-0 z-10 flex flex-col items-center justify-start bg-[#fcf6f4] px-6 pt-10 text-center sm:pt-14"
                 >
                   <p className="font-display text-2xl text-burgundy-dark">
                     The booking calendar didn’t load.
@@ -111,7 +125,10 @@ export function CalendlyDiscoveryCall() {
             <Script
               src="https://assets.calendly.com/assets/external/widget.js"
               strategy="afterInteractive"
-              onError={() => setEmbedState("error")}
+              onError={() => {
+                setEmbedHeight(240);
+                setEmbedState("error");
+              }}
             />
           </div>
         </FadeIn>
