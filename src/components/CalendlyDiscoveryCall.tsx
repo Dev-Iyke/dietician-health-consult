@@ -59,12 +59,13 @@ export function CalendlyDiscoveryCall() {
         <FadeIn>
           <div className="mx-auto mt-8 max-w-[1080px] sm:mt-10">
             <div
-              className="relative min-h-[900px] bg-cream sm:min-h-[820px]"
+              className="relative min-h-[700px] bg-cream"
               aria-busy={embedState === "loading"}
             >
               <div
-                className="calendly-inline-widget h-[900px] min-w-[320px] w-full md:h-[820px]"
+                className="calendly-inline-widget h-[700px] min-w-[320px] w-full"
                 data-url={siteContent.calendlyUrl}
+                data-resize="true"
               />
 
               {embedState === "loading" ? (

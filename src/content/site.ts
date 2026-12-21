@@ -3,7 +3,7 @@ export const siteContent = {
   slogan: "Better health with foods you love",
   location: "Edmonton, Alberta, Canada",
   bookingUrl: "https://www.colib.io/Booking/dietitian-health-consult",
-  calendlyUrl: "https://calendly.com/obasiikechukwu761/free-discovery-call?hide_gdpr_banner=1&background_color=f1e6db&text_color=830b38&primary_color=4b142b",
+  calendlyUrl: "https://calendly.com/deviyke-labs/free-discovery-call?hide_gdpr_banner=1&background_color=f1e6db&text_color=830b38&primary_color=4b142b",
   contact: {
     email: "info@dietitianhealthconsult.com",
     phone: null as string | null,
