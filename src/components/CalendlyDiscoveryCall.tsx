@@ -72,7 +72,7 @@ export function CalendlyDiscoveryCall() {
                 <div
                   role="status"
                   aria-live="polite"
-                  className="absolute inset-0 z-10 flex flex-col items-center justify-center gap-4 bg-cream px-6 text-center"
+                  className="absolute inset-0 z-10 flex flex-col items-center justify-start gap-4 bg-cream px-6 pt-10 text-center sm:pt-14"
                 >
                   <LoaderCircle
                     aria-hidden="true"
@@ -87,7 +87,7 @@ export function CalendlyDiscoveryCall() {
               {embedState === "error" ? (
                 <div
                   role="alert"
-                  className="absolute inset-0 z-10 flex flex-col items-center justify-center bg-[#fcf6f4] px-6 text-center"
+                  className="border absolute inset-0 z-10 flex flex-col items-center justify-start bg-[#fcf6f4] px-6 pt-10 text-center sm:pt-14"
                 >
                   <p className="font-display text-2xl text-burgundy-dark">
                     The booking calendar didn’t load.
