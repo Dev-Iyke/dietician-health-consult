@@ -123,7 +123,7 @@ export const siteContent = {
       includes: [
         "One 60-minute comprehensive nutrition assessment",
         "Review of health history, eating habits, and nutrition concerns",
-        "Personalized recommendations and collaborative goal setting",
+        "Personalized nutrition recommendations and collaborative goal setting",
         "Practical action steps tailored to your health goals",
         "Nutrition education resources and handouts",
         "Personalized tracking tools where appropriate",
@@ -242,12 +242,6 @@ export const siteContent = {
       },
     ],
   },
-  oneOffSection: {
-    eyebrow: "One-time nutrition support",
-    title: "Looking for one-time nutrition support?",
-    description:
-      "Choose a focused consultation or personalized 7-day meal plan for practical support without committing to a multi-week program.",
-  },
   discoveryCall: {
     eyebrow: "A free 15-minute introduction",
     title: "Let’s find a helpful place to start.",
@@ -283,41 +277,6 @@ export const siteContent = {
       },
     ],
   },
-  oneOffServices: [
-    {
-      name: "Initial nutrition consultation",
-      duration: "60 minutes",
-      price: "$170 CAD",
-      description:
-        "A comprehensive conversation about your nutrition needs, with personalized strategies and goals to guide your next steps.",
-      note: "A standalone appointment; no follow-up sessions are included.",
-    },
-    {
-      name: "Follow-up consultation",
-      duration: "45 minutes",
-      price: "$110 CAD",
-      description:
-        "A focused follow-up for people who have already completed an initial consultation with Grace.",
-      note: "For returning clients after an initial session.",
-    },
-    {
-      name: "Personalized 7-day meal plan",
-      duration: "30-minute virtual consultation",
-      price: "$250 CAD",
-      description:
-        "A personalized plan shaped around your food preferences, lifestyle, goals, and nutrition needs, with an adaptable grocery list.",
-      note:
-        "Includes one week of secure messaging after you receive your plan. This is a standalone service, not ongoing nutrition counselling.",
-    },
-  ],
-  quickCheckIn: {
-    name: "Quick check-in",
-    duration: "45 minutes",
-    price: "$95 CAD",
-    eligibility: "Available to previous clients only",
-    description:
-      "A lower-cost, 45-minute option for returning clients whose package has ended and who need brief follow-up support. This is not an initial appointment; it is reserved for people who have worked with Grace before.",
-  },
   faqSection: {
     eyebrow: "A few helpful details",
     title: "Questions before you get started?",
@@ -333,7 +292,7 @@ export const siteContent = {
     {
       question: "Do I need to choose a package?",
       answer:
-        "No. You can choose a package for ongoing support, book a one-off consultation, or select a personalized 7-day meal plan through the booking portal.",
+        "No. You can choose one of the three support packages or book the standalone personalized 7-day meal-plan service. A complimentary discovery call is also available if you would like to ask questions before deciding.",
     },
     {
       question: "What is the difference between Thrive and Nourish?",
@@ -341,14 +300,9 @@ export const siteContent = {
         "Both include a personalized 7-day meal plan and grocery list, a meal-planning and food-skills session, and secure messaging. Thrive provides two months of support and one follow-up consultation; Nourish extends support to four months, includes two follow-up consultations, and adds ongoing progress reviews and long-term maintenance strategies.",
     },
     {
-      question: "Can I book a single appointment?",
+      question: "Can I get a personalized meal plan without a package?",
       answer:
-        "Yes. The booking portal offers an initial nutrition consultation, a follow-up consultation for people who have already had an initial session, and a personalized 7-day meal plan.",
-    },
-    {
-      question: "What is a quick check-in?",
-      answer:
-        "It is a 45-minute, $95 appointment for returning clients who have worked with Grace before and need brief support after a package ends. It is intended for previous clients, not as a first appointment.",
+        "Yes. The standalone service includes a 30-minute virtual consultation, a personalized 7-day meal plan with an adaptable grocery list, and one week of secure messaging after you receive your plan.",
     },
     {
       question: "Are appointments virtual or in person?",
@@ -358,7 +312,7 @@ export const siteContent = {
     {
       question: "How do I book?",
       answer:
-        "Select any Book button to open the Colib booking page. You can choose a package or one-off service there and continue with booking and payment.",
+        "Select a Book button to open the Colib booking page, where you can choose a package or the standalone meal-plan service and continue with booking and payment.",
     },
     {
       question: "Where should I share personal health information?",
