@@ -56,9 +56,10 @@ $phone = trim(preg_replace('/[\r\n\t]+/', ' ', (string) ($data['phone'] ?? '')) 
 $region = (string) ($data['numberRegion'] ?? '');
 $callbackWindow = (string) ($data['callbackWindow'] ?? '');
 $callbackWindows = [
-    'sat_2_4' => 'Saturday, 2-4 p.m. (Edmonton time)',
-    'sat_7_9' => 'Saturday, 7-9 p.m. (Edmonton time)',
-    'sun_5_7' => 'Sunday, 5-7 p.m. (Edmonton time)',
+    'tue_5_6' => 'Tuesday, 5-6 p.m. (Edmonton time)',
+    'thu_5_6' => 'Thursday, 5-6 p.m. (Edmonton time)',
+    'sat_1_2' => 'Saturday, 1-2 p.m. (Edmonton time)',
+    'sun_8_9' => 'Sunday, 8-9 a.m. (Edmonton time)',
 ];
 $whatsappReady = ($data['whatsappReady'] ?? false) === true;
 $consent = ($data['consent'] ?? false) === true;

@@ -3,6 +3,7 @@ export const siteContent = {
   slogan: "Better health with foods you love",
   location: "Edmonton, Alberta, Canada",
   bookingUrl: "https://www.colib.io/Booking/dietitian-health-consult",
+  calendlyUrl: "https://calendly.com/obasiikechukwu761/free-discovery-call?hide_gdpr_banner=1&background_color=f1e6db&text_color=830b38&primary_color=4b142b",
   contact: {
     email: "info@dietitianhealthconsult.com",
     phone: null as string | null,
@@ -264,6 +265,8 @@ export const siteContent = {
     title: "Let’s find a helpful place to start.",
     description:
       "Share a few contact details and what you’d like to learn about. Dietitian Health Consult will be in touch to arrange a free discovery call.",
+    calendlyDescription:
+      "Choose a confirmed 15-minute discovery call time. Calendly will show availability in your local time zone and email your booking confirmation.",
     topics: [
       "Packages and fees",
       "What to expect at an initial consultation",
@@ -272,25 +275,32 @@ export const siteContent = {
     ],
     callbackWindows: [
       {
-        value: "sat_2_4",
-        label: "Saturday, 2-4 p.m. (Edmonton time)",
-        dayOfWeek: 6,
-        startHour: 14,
-        endHour: 16,
-      },
-      {
-        value: "sat_7_9",
-        label: "Saturday, 7-9 p.m. (Edmonton time)",
-        dayOfWeek: 6,
-        startHour: 19,
-        endHour: 21,
-      },
-      {
-        value: "sun_5_7",
-        label: "Sunday, 5-7 p.m. (Edmonton time)",
-        dayOfWeek: 0,
+        value: "tue_5_6",
+        label: "Tuesday, 5-6 p.m. (Edmonton time)",
+        dayOfWeek: 2,
         startHour: 17,
-        endHour: 19,
+        endHour: 18,
+      },
+      {
+        value: "thu_5_6",
+        label: "Thursday, 5-6 p.m. (Edmonton time)",
+        dayOfWeek: 4,
+        startHour: 17,
+        endHour: 18,
+      },
+      {
+        value: "sat_1_2",
+        label: "Saturday, 1-2 p.m. (Edmonton time)",
+        dayOfWeek: 6,
+        startHour: 13,
+        endHour: 14,
+      },
+      {
+        value: "sun_8_9",
+        label: "Sunday, 8-9 a.m. (Edmonton time)",
+        dayOfWeek: 0,
+        startHour: 8,
+        endHour: 9,
       },
     ],
   },
