@@ -1,4 +1,5 @@
 import { AlertCircle, ArrowUpRight, Check, Clock3 } from "lucide-react";
+import Link from "next/link";
 import { Button } from "@/components/Button";
 import { FadeIn } from "@/components/fade-in";
 import { siteContent } from "@/content/site";
@@ -181,6 +182,24 @@ export function Packages() {
                     {siteContent.standaloneMealPlan.suitability}
                   </p>
                 </div>
+                <p className="mt-3 text-sm leading-6 text-burgundy-dark">
+                  Not sure which option is right for you? Let&apos;s help you find
+                  the best starting point.{" "}
+                  <Link
+                    href="#discovery-call"
+                    className="font-semibold text-burgundy underline decoration-burgundy/40 underline-offset-4 transition-colors hover:text-burgundy-dark hover:decoration-burgundy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-burgundy"
+                  >
+                    Book a discovery call
+                  </Link>{" "}
+                  or email us at{" "}
+                  <a
+                    href={`mailto:${siteContent.contact.email}`}
+                    className="font-semibold text-burgundy underline decoration-burgundy/40 underline-offset-4 transition-colors hover:text-burgundy-dark hover:decoration-burgundy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-burgundy"
+                  >
+                    {siteContent.contact.email}
+                  </a>
+                  .
+                </p>
               </div>
 
               <div className="flex flex-col items-start gap-3 border-t border-burgundy/15 pt-5 lg:w-[240px] lg:border-l lg:border-t-0 lg:items-stretch lg:pl-8 lg:pt-0">
@@ -219,7 +238,13 @@ export function Packages() {
             <p className="mb-2 text-xs text-stone-500 sm:hidden">
               Swipe to compare all four options.
             </p>
-            <div className="overflow-x-auto rounded-xl border border-burgundy/15 bg-white shadow-[0_18px_45px_-40px_rgba(75,20,43,0.7)]">
+            <div
+              className="overflow-x-auto rounded-xl border border-burgundy/15 bg-white shadow-[0_18px_45px_-40px_rgba(75,20,43,0.7)]"
+              style={{
+                scrollbarColor: "rgba(131, 11, 56, 0.65) rgba(131, 11, 56, 0.08)",
+                scrollbarWidth: "thin",
+              }}
+            >
               <table className="w-full min-w-[900px] border-separate border-spacing-0 text-left text-sm">
                 <caption className="sr-only">
                   Comparison of the standalone personalized meal plan and the
