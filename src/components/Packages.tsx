@@ -1,4 +1,4 @@
-import { ArrowUpRight, Check, Clock3 } from "lucide-react";
+import { AlertCircle, ArrowUpRight, Check, Clock3 } from "lucide-react";
 import { Button } from "@/components/Button";
 import { FadeIn } from "@/components/fade-in";
 import { siteContent } from "@/content/site";
@@ -6,7 +6,7 @@ import { siteContent } from "@/content/site";
 export function Packages() {
   const comparisonOptions = [
     {
-      name: "Meal plan only",
+      name: "Standalone meal plan",
       price: siteContent.standaloneMealPlan.price,
     },
     ...siteContent.packages.map((program) => ({
@@ -54,7 +54,9 @@ export function Packages() {
                         <p
                           className={`text-[10px] font-semibold uppercase tracking-[0.16em] ${featured ? "text-white/65" : "text-stone-500"}`}
                         >
-                          Nutrition program
+                          {featured
+                            ? "Best value package"
+                            : "Nutrition program"}
                         </p>
                         <h3 className="mt-2 font-display text-3xl leading-tight sm:text-4xl">
                           {program.name}
@@ -146,10 +148,16 @@ export function Packages() {
                 <p className="mt-3 text-sm leading-6 text-stone-700 sm:max-w-[850px] sm:text-base sm:leading-7">
                   {siteContent.standaloneMealPlan.description}
                 </p>
-                <p className="mt-2 flex items-center gap-2 text-sm font-medium text-burgundy-dark">
+                <p className="mt-4 border-l-2 border-burgundy/40 pl-3 text-sm leading-6 text-stone-700">
+                  <span className="font-semibold text-burgundy-dark">
+                    Best suited for:{" "}
+                  </span>
+                  {siteContent.standaloneMealPlan.bestFor}
+                </p>
+                {/* <p className="mt-2 flex items-center gap-2 text-sm font-medium text-burgundy-dark">
                   <Clock3 aria-hidden="true" size={16} />
                   {siteContent.standaloneMealPlan.duration}
-                </p>
+                </p> */}
 
                 <ul className="mt-5 grid gap-3 sm:grid-cols-3 sm:gap-4">
                   {siteContent.standaloneMealPlan.includes.map((item) => (
@@ -167,9 +175,12 @@ export function Packages() {
                   ))}
                 </ul>
 
-                <p className="mt-5 border-l-2 border-burgundy/40 pl-3 text-sm leading-6 text-burgundy-dark/85">
-                  {siteContent.standaloneMealPlan.suitability}
-                </p>
+                <div className="bg-red-200 rounded-md flex gap-2 lg:gap-4 p-2 lg:p-4 mt-4">
+                  <AlertCircle className="text-red-700" size={46} strokeWidth={3} />
+                  <p className="text-sm leading-6 text-burgundy-dark">
+                    {siteContent.standaloneMealPlan.suitability}
+                  </p>
+                </div>
               </div>
 
               <div className="flex flex-col items-start gap-3 border-t border-burgundy/15 pt-5 lg:w-[240px] lg:border-l lg:border-t-0 lg:items-stretch lg:pl-8 lg:pt-0">

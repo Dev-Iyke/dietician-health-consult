@@ -108,8 +108,8 @@ export const siteContent = {
     eyebrow: "Nutrition support programs",
     title: "Choose support that fits your goals and your life.",
     description:
-      "From a focused starting point to longer-term guidance, each virtual program brings together evidence-informed nutrition care and practical support.",
-    bookingNote: "Booking and payment are completed through the Colib client portal.",
+      "From a focused starting point to longer-term guidance, each program brings together evidence-informed nutrition care and practical support. All appointments are virtual.",
+    bookingNote: "All prices are in Canadian dollars.",
   },
   packages: [
     {
@@ -117,16 +117,16 @@ export const siteContent = {
       price: "$145 CAD",
       duration: "3 weeks",
       description:
-        "Get professional guidance and a practical way forward, while keeping the flexibility to put recommendations into practice on your own.",
+        "Get the guidance you need to get started. A simple, supportive start to understanding your needs and better nutrition.",
       bestFor:
-        "People with a specific nutrition concern or who are ready to get started without ongoing follow-up consultations or a meal plan.",
+        "Individuals who want professional nutrition guidance, have specific nutrition concerns, or need help getting started with healthier eating habits. Ideal for those who feel comfortable implementing recommendations independently without requiring ongoing follow-up consultations or a personalized meal plan.",
       includes: [
         "One 60-minute comprehensive nutrition assessment",
         "Review of health history, eating habits, and nutrition concerns",
         "Personalized nutrition recommendations and collaborative goal setting",
         "Practical action steps tailored to your health goals",
-        "Nutrition education resources and handouts",
-        "Personalized tracking tools where appropriate",
+        "Relevant nutrition education resources and handouts",
+        "Personalized health and nutrition tracking tools where appropriate",
         "Evidence-supported supplement information, if needed",
         "Three weeks of secure messaging support",
         "Personalized 7-day meal plan for $155 CAD (38% off the standalone price)",
@@ -137,9 +137,9 @@ export const siteContent = {
       price: "$380 CAD",
       duration: "2 months",
       description:
-        "A personalized meal plan, food skills, and accountability to help turn nutrition guidance into habits that work in real life.",
+        "Your personalized nutrition plan, with the skills and support to make it work. Learn how to eat well, make confident food choices, and achieve your goals with everything you need.",
       bestFor:
-        "People who want a meal plan alongside practical education and support for many chronic conditions or weight-management goals.",
+        "Individuals who want a personalized meal plan alongside practical nutrition education, professional guidance, and accountability. Ideal for people working towards improving chronic conditions such as weight management, diabetes, high blood pressure, high cholesterol, chronic kidney disease, PCOS, fatty liver disease (MASLD), perimenopause, and menopausal weight changes.",
       featured: true,
       includes: [
         "One 60-minute comprehensive nutrition assessment",
@@ -149,9 +149,10 @@ export const siteContent = {
         "One 45-minute follow-up consultation",
         "One 45-minute meal-planning and food-skills session",
         "Evidence-supported supplement information, if needed",
-        "Nutrition education resources and tracking tools where appropriate",
+        "Relevant nutrition education resources and handouts",
+        "Personalized health and nutrition tracking tools where appropriate",
         "Two months of secure messaging support",
-        "Progress review and adjustments to recommendations",
+        "Progress review and adjustments to nutrition recommendations",
       ],
     },
     {
@@ -159,9 +160,9 @@ export const siteContent = {
       price: "$580 CAD",
       duration: "4 months",
       description:
-        "Build a stronger foundation for lasting nutrition habits with extended guidance, accountability, and a plan for maintaining progress.",
+        "Build a stronger foundation for lasting change in nutrition habits and health improvement through extended guidance and support.",
       bestFor:
-        "People with several health or nutrition goals, or who would benefit from more time and support to build sustainable habits.",
+        "Individuals who want more comprehensive, longer-term nutrition support, have multiple health and nutrition goals, or need additional time and accountability to develop sustainable lifestyle habits. Particularly suitable for people who want continued professional guidance while building confidence and independence with food choices.",
       includes: [
         "One 60-minute comprehensive nutrition assessment",
         "Review of health history, eating habits, and nutrition concerns",
@@ -170,7 +171,8 @@ export const siteContent = {
         "Two 45-minute follow-up consultations",
         "One 45-minute meal-planning and food-skills session",
         "Evidence-supported supplement information, if needed",
-        "Nutrition education resources and tracking tools where appropriate",
+        "Relevant nutrition education resources and handouts",
+        "Personalized health and nutrition tracking tools where appropriate",
         "Four months of secure messaging support",
         "Ongoing progress reviews and adjustments",
         "Long-term maintenance and sustainability strategies",
@@ -179,26 +181,32 @@ export const siteContent = {
   ],
   standaloneMealPlan: {
     eyebrow: "A focused, standalone service",
-    title: "Just looking for a personalized meal plan?",
+    title: "Just interested in a personalized meal plan?",
     description:
-      "If you have a clear nutrition goal and do not need ongoing nutrition counselling, get a practical 7-day plan shaped around your preferences, lifestyle, and nutrition needs.",
+      "Not everyone needs ongoing nutrition coaching and support. If you already have a clear nutrition goal and would simply like professional help planning meals to help reach it, this standalone service may be a good fit. It includes a brief 30-minute consultation, a personalized meal plan shaped around your food preferences, lifestyle, and nutrition needs, and messaging support.",
+    bestFor:
+      "Individuals who have a relatively clear nutrition goal and would like a Registered Dietitian to create a practical meal plan around their food preferences, lifestyle, and nutritional needs without ongoing nutrition counselling or follow-up support.",
     price: "$250 CAD",
     duration: "30-minute virtual consultation",
     includes: [
-      "A brief consultation with a Registered Dietitian",
-      "Personalized 7-day meal plan and adaptable grocery list",
+      "One 30-minute virtual consultation",
+      "Personalized 7-day meal plan with recommendations and an adaptable grocery list",
       "One week of secure messaging support after receiving your plan",
     ],
     addOn:
       "Already on a Starter package? Add the personalized 7-day meal plan, grocery list, and one extra week of secure messaging for $155 CAD — 38% off the standalone price.",
     suitability:
-      "This standalone service may not be the right fit for complex health conditions, multiple nutrition concerns, or goals that need ongoing guidance. Starter, Thrive, or Nourish may be a better fit.",
+      "This standalone service may not be the right fit for complex health conditions, multiple nutrition concerns, or goals that need ongoing guidance and accountability. Starter, Thrive, or Nourish may be a better fit.",
   },
   packageComparison: {
     title: "Compare your options",
     description:
       "See what is included in each option. The meal plan is available on its own, as a Starter add-on, or as part of Thrive and Nourish.",
     rows: [
+      {
+        label: "Price",
+        values: ["$250 CAD", "$145 CAD", "$380 CAD", "$580 CAD"],
+      },
       {
         label: "Support period",
         values: ["1 week", "3 weeks", "2 months", "4 months"],
@@ -239,6 +247,15 @@ export const siteContent = {
       {
         label: "Long-term maintenance strategies",
         values: ["Not included", "Not included", "Not included", "Included"],
+      },
+      {
+        label: "Focus",
+        values: [
+          "Personalized meal plan",
+          "Nutrition guidance and support",
+          "Skill building and accountability",
+          "Long-term support and maintenance",
+        ],
       },
     ],
   },
