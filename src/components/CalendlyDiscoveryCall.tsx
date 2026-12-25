@@ -71,7 +71,7 @@ export function CalendlyDiscoveryCall() {
         </FadeIn>
 
         <FadeIn>
-          <div className="mx-auto mt-8 max-w-[1080px] sm:mt-10">
+          <div className="mx-auto mt-8 max-w-[1380px] sm:mt-10">
             <div
               className="relative bg-cream"
               aria-busy={embedState === "loading"}

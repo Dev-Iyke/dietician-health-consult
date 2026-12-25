@@ -3,7 +3,7 @@ export const siteContent = {
   slogan: "Better health with foods you love",
   location: "Edmonton, Alberta, Canada",
   bookingUrl: "https://www.colib.io/Booking/dietitian-health-consult",
-  calendlyUrl: "https://calendly.com/deviyke-labs/free-discovery-call?hide_gdpr_banner=1&background_color=f1e6db&text_color=830b38&primary_color=4b142b",
+  calendlyUrl: "https://calendly.com/dietitianhealthconsult/free-discovery-call?hide_gdpr_banner=1&background_color=f1e6dbce&text_color=4b142b&primary_color=830b38",
   contact: {
     email: "info@dietitianhealthconsult.com",
     phone: null as string | null,
@@ -115,7 +115,7 @@ export const siteContent = {
   packages: [
     {
       name: "Starter",
-      price: "$145 CAD",
+      price: "$175 CAD",
       duration: "3 weeks",
       description:
         "Get the guidance you need to get started. A simple, supportive start to understanding your needs and better nutrition.",
@@ -130,12 +130,12 @@ export const siteContent = {
         "Personalized health and nutrition tracking tools where appropriate",
         "Evidence-supported supplement information, if needed",
         "Three weeks of secure messaging support",
-        "Personalized 7-day meal plan for $155 CAD (38% off the standalone price)",
+        "Personalized 7-day meal plan for $170 CAD (42% off the standalone price)",
       ],
     },
     {
       name: "Thrive",
-      price: "$380 CAD",
+      price: "$420 CAD",
       duration: "2 months",
       description:
         "Your personalized nutrition plan, with the skills and support to make it work. Learn how to eat well, make confident food choices, and achieve your goals with everything you need.",
@@ -158,7 +158,7 @@ export const siteContent = {
     },
     {
       name: "Nourish",
-      price: "$580 CAD",
+      price: "$590 CAD",
       duration: "4 months",
       description:
         "Build a stronger foundation for lasting change in nutrition habits and health improvement through extended guidance and support.",
@@ -187,7 +187,7 @@ export const siteContent = {
       "Not everyone needs ongoing nutrition coaching and support. If you already have a clear nutrition goal and would simply like professional help planning meals to help reach it, this standalone service may be a good fit. It includes a brief 30-minute consultation, a personalized meal plan shaped around your food preferences, lifestyle, and nutrition needs, and messaging support.",
     bestFor:
       "Individuals who have a relatively clear nutrition goal and would like a Registered Dietitian to create a practical meal plan around their food preferences, lifestyle, and nutritional needs without ongoing nutrition counselling or follow-up support.",
-    price: "$250 CAD",
+    price: "$295 CAD",
     duration: "30-minute virtual consultation",
     includes: [
       "One 30-minute virtual consultation",
@@ -195,7 +195,7 @@ export const siteContent = {
       "One week of secure messaging support after receiving your plan",
     ],
     addOn:
-      "Already on a Starter package? Add the personalized 7-day meal plan, grocery list, and one extra week of secure messaging for $155 CAD — 38% off the standalone price.",
+      "Already on a Starter package? Add the personalized 7-day meal plan, grocery list, and one extra week of secure messaging for $170 CAD — 42% off the standalone price.",
     suitability:
       "This standalone service may not be the right fit for complex health conditions, multiple nutrition concerns, or goals that need ongoing guidance and accountability. Starter, Thrive, or Nourish may be a better fit.",
   },
@@ -206,7 +206,7 @@ export const siteContent = {
     rows: [
       {
         label: "Price",
-        values: ["$250 CAD", "$145 CAD", "$380 CAD", "$580 CAD"],
+        values: ["$295 CAD", "$175 CAD", "$420 CAD", "$590 CAD"],
       },
       {
         label: "Support period",
@@ -218,7 +218,7 @@ export const siteContent = {
       },
       {
         label: "Personalized 7-day meal plan",
-        values: ["Included", "Optional add-on: 38% off ($155 CAD)", "Included", "Included"],
+        values: ["Included", "Optional add-on: 42% off ($170 CAD)", "Included", "Included"],
       },
       {
         label: "Grocery list",
