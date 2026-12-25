@@ -9,7 +9,7 @@ const footerLinks = [
   { label: "About the dietitian", href: "#about" },
   { label: "Services", href: "#services" },
   { label: "Packages", href: "#packages" },
-  { label: "One-off appointments", href: "#one-off-appointments" },
+  { label: "Free discovery call", href: "#discovery-call" },
   { label: "FAQs", href: "#faqs" },
 ];
 
